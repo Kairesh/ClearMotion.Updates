@@ -1,9 +1,9 @@
 {
   "product": "ClearMotion",
-  "version": "1.0.5",
-  "releaseNotes": "ClearMotion v1.0.5 — Text NaN Fix, SFX Trim Fix, AMOLED Default & KaiFXstudio Author:\n• Fixed AE Text Animation error: Unable to call setValueAtTime (NaN is not a number) with strict ES3 safe-number/time guards across Text, Titles, and Texto (including comma-decimal locales)\n• Fixed SFX trimming in Premiere Pro (Time object ticks + fallback) and After Effects (trim-in-only + safe outPoint order), plus added draggable green/amber handle caps, In/Out number fields & Set buttons, and real audio duration fallback\n• Disabled Ambient Background Gradient by default — fresh installs start on clean pure AMOLED black (still toggleable anytime in Settings → Theme)\n• Updated Author name to KaiFXstudio",
-  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.5/ClearMotion_Update.zip",
+  "version": "1.0.6",
+  "releaseNotes": "ClearMotion v1.0.6 — Premiere Pro Connection & Infinite APPLY Hang Fix:\n• Fixed Premiere Pro long-form timelines hanging on APPLY and showing Preview / Browser Dev\n• Added strict evalScript timeouts (ping 4.5s, init 8s, apply 18s, heavy builds 45s) + auto cache reset so APPLY can never spin forever\n• Made PR cm_ping ultra-fast O(1) (no full-timeline track/clip scan!) & added nodeId lookup in collectTargetClips\n• Added in-flight & busy polling guards so background pings never flood Premiere Pro during APPLY\n• Instant synchronous host detection (shows Premiere Pro / After Effects immediately) + click Preview pill to retry connection\n• Switched updater reload from URL query replace to clean location.reload() to avoid detached frames in PR 27.0.1",
+  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.6/ClearMotion_Update.zip",
   "backupPackageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/main/ClearMotion_Update.zip",
-  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.5",
-  "tag": "cm-v1.0.5"
+  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.6",
+  "tag": "cm-v1.0.6"
 }
