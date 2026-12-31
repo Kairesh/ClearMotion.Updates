@@ -1,8 +1,8 @@
 {
   "product": "ClearMotion",
-  "version": "1.0.1",
-  "releaseNotes": "ClearMotion v1.0.1 — Web → AE & SS → AE Fidelity Overhaul:\n• Web Capture Extension v1.1: true CSS z-index/stacking paint order (1,200 elements), Range.getClientRects() text boxes, RGBA alpha, gradients, 4-side borders, box-shadows, 2× PNG SVG rasterization & 1:1 browser reference plate (auto-rescues CORS images)\n• After Effects Web→AE builder: sourceRect text anchor alignment, uniform 1080 scaling, ADBE Ramp gradients, single-side border strips, masks & eye-off Reference Guide Layer\n• SS → AE UIED detector (480px Sobel + dual-pass nested detection, horizontal text-line grouping, solid buttons stay SHAPE), feathered local-rim knockout & BG Plate selector\n• Panel Compare overlay preview & settled playhead on open\n• Reload ClearMotion Web Capture in chrome://extensions for Web→AE v1.1",
-  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.1/ClearMotion_Update.zip",
+  "version": "1.0.2",
+  "releaseNotes": "ClearMotion v1.0.2 — Web→AE Spotify Fixes, Project Folders & Full Layer Flexibility:\n• Fixed corrupted block/triangle fonts (strict font matcher blocks 1-letter O/P/R/L & pixel fonts; clean Inter/Segoe/Arial weight fallback + per-font mapping dropdown!)\n• Web Capture Extension v1.2: text-free hero BG crop pass (fixes double Karan Aujla!), blank/lazy image rescue (fixes solid-color covers!), & alpha/multi-stop gradient PNGs (fixes hard-cut olive/dark fades!)\n• Studio Project Panel Folders & Sub-Folders (ClearMotion · Web2AE / SS2AE -> Comps / Images / Icons / Gradients / Reference / Solids) + Timeline color labels\n• Full Flexibility + Static Mode: None (Static) zero-keyframe option, Easing, Sequence, Per-Type & Per-Layer Editor (search, eye toggle, rename, motion override, X/Y nudge), Custom W×H, Knockout Target & Strength\n• IMPORTANT: After updating, open chrome://extensions and click Reload on ClearMotion Web Capture to get v1.2!",
+  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.2/ClearMotion_Update.zip",
   "backupPackageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/main/ClearMotion_Update.zip",
-  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.1"
+  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.2"
 }
