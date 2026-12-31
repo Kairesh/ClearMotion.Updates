@@ -1,8 +1,10 @@
 {
   "product": "ClearMotion",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "releaseNotes": "ClearMotion v1.0.3 — Unclipped Dropdowns, Fullscreen Studio Inspector, Delete Captures & Extension v1.3:\n• Fixed GlassSelect dropdown clipping inside scrollable layer lists (renders unclipped via body portal with smart auto-flip!)\n• Added Fullscreen Split Studio Inspector (big zoomable preview + side-by-side layer stack) & live hover/click element highlight badges in both Web→AE and SS→AE\n• Added Delete (Trash) button per capture & Clear All button in Web→AE Captures list\n• Chrome Extension v1.3: floating on-page picker toolbar that stays open even after popup closes (powered by background.js!), Drag Area multi-element marquee box, Scroll Free mode, and ↑ Parent / ↓ Child element picker\n• IMPORTANT: After updating, open chrome://extensions and click Reload on ClearMotion Web Capture to get v1.3!",
-  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.3/ClearMotion_Update.zip",
+  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.4/ClearMotion_Update.zip",
   "backupPackageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/main/ClearMotion_Update.zip",
-  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.3"
+  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.3",
+  "tag": "cm-v1.0.4",
+  "notes": "v1.0.4: Fixed Studio Inspector scrolling, zoom/pan top-left clipping, and overlapping BUILD footer. Added compact single-line layer rows with visual swatches, draggable split divider, Hide/Show Preview toggle, docked Selected-Layer Editor bar, visible scrollbars, fixed Escape key handling (closes dropdown only), and cleaned nested Suite ZIP packaging."
 }
