@@ -1,9 +1,9 @@
 {
   "product": "ClearMotion",
-  "version": "1.0.4",
-  "releaseNotes": "ClearMotion v1.0.4 — Studio Inspector Scroll, Zoom/Pan & Compact Rows:\n• Fixed broken scrolling, clipped Search bar, and overlapping BUILD footer inside Web→AE & SS→AE Studio\n• Fixed 50%/100%/150% zoom cutting off top-left corner — all edges are now smoothly scrollable + drag-to-pan & Ctrl+Wheel zoom\n• Compact single-line layer rows with visual color/gradient/image/text swatches (9–16 rows visible at once instead of 2–3!)\n• Added draggable split divider, Hide/Show Preview toggle, visible scrollbars, docked Selected-Layer Editor bar & Escape closes dropdown only\n• Tip: Drag ClearMotion panel wider inside After Effects for side-by-side widescreen view!",
-  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.4/ClearMotion_Update.zip",
+  "version": "1.0.5",
+  "releaseNotes": "ClearMotion v1.0.5 — Text NaN Fix, SFX Trim Fix, AMOLED Default & KaiFXstudio Author:\n• Fixed AE Text Animation error: Unable to call setValueAtTime (NaN is not a number) with strict ES3 safe-number/time guards across Text, Titles, and Texto (including comma-decimal locales)\n• Fixed SFX trimming in Premiere Pro (Time object ticks + fallback) and After Effects (trim-in-only + safe outPoint order), plus added draggable green/amber handle caps, In/Out number fields & Set buttons, and real audio duration fallback\n• Disabled Ambient Background Gradient by default — fresh installs start on clean pure AMOLED black (still toggleable anytime in Settings → Theme)\n• Updated Author name to KaiFXstudio",
+  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.5/ClearMotion_Update.zip",
   "backupPackageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/main/ClearMotion_Update.zip",
-  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.4",
-  "tag": "cm-v1.0.4"
+  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.5",
+  "tag": "cm-v1.0.5"
 }
