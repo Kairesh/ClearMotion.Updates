@@ -1,9 +1,9 @@
 {
   "product": "ClearMotion",
-  "version": "1.0.6",
-  "releaseNotes": "ClearMotion v1.0.6 — Premiere Pro Connection & Infinite APPLY Hang Fix:\n• Fixed Premiere Pro long-form timelines hanging on APPLY and showing Preview / Browser Dev\n• Added strict evalScript timeouts (ping 4.5s, init 8s, apply 18s, heavy builds 45s) + auto cache reset so APPLY can never spin forever\n• Made PR cm_ping ultra-fast O(1) (no full-timeline track/clip scan!) & added nodeId lookup in collectTargetClips\n• Added in-flight & busy polling guards so background pings never flood Premiere Pro during APPLY\n• Instant synchronous host detection (shows Premiere Pro / After Effects immediately) + click Preview pill to retry connection\n• Switched updater reload from URL query replace to clean location.reload() to avoid detached frames in PR 27.0.1",
-  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.6/ClearMotion_Update.zip",
+  "version": "1.0.7",
+  "releaseNotes": "ClearMotion v1.0.7 — Adobe 2021+ (CEP 10) Compatibility:\n• Expanded manifest compatibility to After Effects 2021+ (v18.0+) and Premiere Pro 2021+ (v15.0+)\n• Set Vite JS build target to Chromium 74 (ES2019 AST verified across app.js, cm-shield.js & updater) so optional chaining/nullish coalescing never crash on 2021 apps\n• Expanded CSS inset/inset-inline/inset-block shorthands into top/right/bottom/left for Chromium 74 modal & backdrop positioning\n• Preserves all v1.0.6 Premiere Pro timeout/O(1) ping stability fixes & v1.0.5 AE text/SFX trim fixes",
+  "packageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/cm-v1.0.7/ClearMotion_Update.zip",
   "backupPackageUrl": "https://raw.githubusercontent.com/Kairesh/ClearMotion.Updates/main/ClearMotion_Update.zip",
-  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.6",
-  "tag": "cm-v1.0.6"
+  "updateUrl": "https://github.com/Kairesh/ClearMotion.Updates/tree/cm-v1.0.7",
+  "tag": "cm-v1.0.7"
 }
